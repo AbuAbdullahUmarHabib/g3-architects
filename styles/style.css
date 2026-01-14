@@ -15,6 +15,9 @@
 .text-light-gray {
   color: #727272;
 }
+.text-dark-gray {
+  color: #131313;
+}
 .btn-primary {
   background: #ff900e;
   color: #fff;
@@ -23,6 +26,13 @@
   font-size: 1.25rem;
   border-radius: 8px;
   border: 0;
+}
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+main > section {
+  margin-top: 130px;
 }
 /* Header styles */
 .bg-light {
@@ -66,12 +76,51 @@
 .banner img {
   width: 100%;
 }
-
+/* Team section */
+.teams {
+  align-items: center;
+}
+.team-img-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.our-features {
+  margin-left: 130px;
+}
+.our-features h3 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.quicklist {
+  font-weight: 300;
+  color: #727272;
+}
+.highlight {
+  color: #ff900e;
+}
 /* responsive media query */
 
 @media screen and (max-width: 576px) {
   .navbar,
-  .nav-links {
+  .nav-links,
+  .teams {
     flex-direction: column;
+  }
+  .team-img-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .our-features {
+    margin-left: 20px;
+  }
+}
+
+/* Medium Size device */
+@media screen and (min-width: 576px) and (max-width: 992px) {
+  .teams {
+    flex-direction: column;
+  }
+  .our-features {
+    margin: 20px 50px;
   }
 }
