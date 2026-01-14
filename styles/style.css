@@ -131,6 +131,22 @@ main > section {
   max-width: 542px;
   margin-bottom: 100px;
 }
+/* Sponsor section styles */
+.sponsor-container {
+  display: grid;
+  justify-items: center;
+}
+.sponsor-content {
+  text-align: center;
+  max-width: 542px;
+}
+.sponsor-logos {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  justify-items: center;
+  filter: grayscale(1);
+  margin-top: 50px;
+}
 /* responsive media query */
 
 @media screen and (max-width: 576px) {
@@ -140,7 +156,8 @@ main > section {
     flex-direction: column;
   }
   .team-img-container,
-  .facts-container {
+  .facts-container,
+  .sponsor-logos {
     grid-template-columns: 1fr;
   }
   .our-features {
@@ -148,6 +165,9 @@ main > section {
   }
   .facts-container {
     justify-items: center;
+    gap: 24px;
+  }
+  .sponsor-logos {
     gap: 24px;
   }
 }
